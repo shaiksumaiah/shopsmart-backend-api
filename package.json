@@ -1,0 +1,19 @@
+{
+  "name": "shopsmart-api",
+  "version": "1.0.0",
+  "description": "A simple ShopSmart API demonstrating Redis caching, background jobs, and performance monitoring.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "keywords": ["redis", "caching", "background-jobs", "nodejs", "express"],
+  "author": "Shaik Sumaiah",
+  "license": "ISC",
+  "dependencies": {
+    "bull": "^4.16.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "redis": "^5.9.0"
+  }
+}
